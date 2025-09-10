@@ -10,16 +10,23 @@
 <div class="card">
     <h1>Iniciar Sesión</h1>
     <form id="loginForm">
-        <label for="username">Nombre de Usuario:</label>
+        <label for="username">Correo Electronico:</label>
         <input type="text" id="usernameInput" name="username" required>
 
         <label for="password">Contraseña:</label>
         <input type="password" id="passwordInput" name="password" required>
 
-        <button type="submit" id="btn">¡Iniciar Sesión!</button>
+        <button type="submit" id="btn">¡Log-In!</button>
     </form>
 </div>
-<div class="corner-text">Usuario:admin | Contraseña:password</div>
+
+<div class="card-widget card">
+    <div id="ww_361d70a0651dd" v='1.3' loc='id' a='{"t":"horizontal","lang":"en","sl_lpl":1,"ids":["wl6014"],"font":"Arial","sl_ics":"one_a","sl_sot":"celsius","cl_bkg":"image","cl_font":"#FFFFFF","cl_cloud":"#FFFFFF","cl_persp":"#81D4FA","cl_sun":"#FFC107","cl_moon":"#FFC107","cl_thund":"#FF5722"}'>Weather Data Source: <a href="https://wetterlang.de" id="ww_361d70a0651dd_u" target="_blank">Wetter vorhersage 30 tage</a></div>
+    <script async src="https://app3.weatherwidget.org/js/?id=ww_361d70a0651dd"></script>
+</div>
+
+<div class="corner-text">Ingresa con un correo válido y una contraseña de +5 caracteres con al menos una mayúscula.</div>
 <script src="js/login.js"></script>
+<script src="js/savedata.js"></script>
 </body>
 </html>

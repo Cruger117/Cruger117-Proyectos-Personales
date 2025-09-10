@@ -17,18 +17,26 @@ formulario.addEventListener('submit', function(evento) {
         return;
     }
 
-    // Validación de credenciales (aquí puedes cambiar las credenciales)
-    if (usuario === 'admin' && password === 'password') {
-        alert('Inicio de sesión exitoso');
-        // Corregimos la ruta al dashboard
-        window.location.href = "html/dashboard.html";
-
-    } else {
-        alert('Credenciales incorrectas. Intenta de nuevo.');
-        // Limpiamos los campos después de un error
-        campoPassword.value = '';
-        campoPassword.focus();
+    // Validar longitud mínima y mayúscula en password
+    if (password.length < 5 || !/[A-Z]/.test(password)) {
+        alert('La contraseña debe tener al menos 5 caracteres y contener al menos una letra mayúscula.');
+                window.location.href = "index.html";
+        return;
     }
+
+    // Validar email antes de continuar
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailPattern.test(usuario)) {
+        alert('Por favor, ingresa un correo electrónico válido.');
+        window.location.href = 'index.html';
+        return;
+    }
+
+    // Validación de credenciales (ahora permite cualquier usuario/contraseña válidos)
+    alert('Inicio de sesión exitoso');
+    window.location.href = "html/dashboard.html";
+    return;
+
 });
 
 // Funcionalidad adicional: permitir login con Enter

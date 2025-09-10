@@ -4,8 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard</title>
+    <link rel="stylesheet" href="../Styles/styledashboard.css">
 </head>
 <body>
-    <h1>Dashboard</h1>
+    <main class="card">
+        <h1>Usuarios</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Correo</th>
+                    <th>Contraseña</th>
+                </tr>
+            </thead>
+            <tbody id="user_table">
+            </tbody>
+        </table>
+        <button id="logout-btn">Salir</button>
+    </main>
+    <script src="../local_storage/local_storage.js"></script>
+    <script>
+        document.getElementById('logout-btn').addEventListener('click', function() {
+            window.location.href = '../index.html';
+        });
+    </script>
 </body>
 </html>
